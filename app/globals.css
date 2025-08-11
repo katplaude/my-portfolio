@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Define the custom font */
+@font-face {
+  font-family: 'Wagon'; /* Choose a descriptive name for your font */
+  src: url('/fonts/YourFont-Regular.woff2') format('woff2'),
+  url('/fonts/YourFont-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* This is good for performance */
+}
+
+:root {
+  --background: #110D06;
+  --foreground: #F5F5F5;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Wagon', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.wagon-font {
+  font-family: 'Wagon', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}

@@ -1,0 +1,116 @@
+.heroContainer {
+  position: relative;
+}
+
+.cvButton {
+  position: absolute;
+  right: 80px;
+  top: 80px;
+  z-index: 20;
+}
+
+.cvButtonInner {
+  border: 1px solid #FF8CD3;
+  border-radius: 30px;
+  padding: 12px 24px;
+}
+
+.cvButtonText {
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 30px;
+  color: #FFB1ED;
+}
+
+.heroImage {
+  width: 100%;
+  height: 859px;
+  object-fit: cover;
+  aspect-ratio: 199/132;
+}
+
+.mainTitle {
+  position: absolute;
+  left: 600px;
+  top: 244px;
+  width: 582px;
+  height: 198px;
+}
+
+.mainTitleText {
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 90px;
+  line-height: normal;
+  color: #FAFA00;
+}
+
+.subtitle {
+  position: absolute;
+  left: 750px;
+  top: 442px;
+  width: 506px;
+  height: 88px;
+}
+
+.subtitleText {
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 55px;
+  line-height: normal;
+  color: #F5F5F5;
+}
+
+.portfolioContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 100px;
+  margin-bottom: 100px;
+
+}
+
+.portfolioTitle {
+  position: absolute;
+  right: 30px;
+  top: 904px;
+  width: 427px;
+  height: 176px;
+}
+
+.portfolioTitleText {
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 80px;
+  line-height: normal;
+  color: #88BAFF;
+}
+
+.description {
+  position: absolute;
+  left: 48px;
+  top: 918px;
+  width: 590px;
+  height: 165px;
+}
+
+.descriptionText {
+  font-family: inherit;
+  font-size: 30px;
+  line-height: normal;
+}
+
+.descriptionBold {
+  font-weight: 700;
+  color: #F5F5F5;
+}
+
+.descriptionHighlight {
+  font-weight: 700;
+  color: #FF8CD3;
+}
+
+.descriptionNormal {
+  font-weight: 400;
+  color: #F5F5F5;
+}

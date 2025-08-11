@@ -1,0 +1,13 @@
+.container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #110D06;
+  overflow: hidden;
+}
+
+.mainContent {
+  position: relative;
+  z-index: 10;
+  gap: 100px;
+}

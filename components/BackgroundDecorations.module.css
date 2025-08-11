@@ -1,0 +1,44 @@
+.gradientCircle1 {
+  position: absolute;
+  left: -24px;
+  top: 1199px;
+  width: 660px;
+  height: 660px;
+  border-radius: 50%;
+}
+
+.gradientCircle2 {
+  position: absolute;
+  left: 625px;
+  top: 1937px;
+  width: 660px;
+  height: 660px;
+  border-radius: 50%;
+}
+
+.gradientCircle3 {
+  position: absolute;
+  left: -28px;
+  top: 4102px;
+  width: 660px;
+  height: 660px;
+  border-radius: 50%;
+}
+
+.gradientCircle4 {
+  position: absolute;
+  left: -24px;
+  top: 2646px;
+  width: 660px;
+  height: 660px;
+  border-radius: 50%;
+}
+
+.gradientCircle5 {
+  position: absolute;
+  left: 620px;
+  top: 3376px;
+  width: 660px;
+  height: 660px;
+  border-radius: 50%;
+}
